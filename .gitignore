@@ -1,0 +1,17 @@
+# Datasets
+N_plantseg/
+plantseg/
+
+# Outputs
+*.npy
+*.txt
+*.ipynb
+
+# IDE / system
+.idea/
+.vscode/
+.vscode-server/
+.cursor-server/
+.windsurf-server/
+.lightning_studio/
+.keras/
